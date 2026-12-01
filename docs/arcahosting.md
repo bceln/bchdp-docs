@@ -12,7 +12,7 @@ Arca is built on [Islandora](https://www.islandora.ca/), a Canadian-developed op
 
 Digital materials of all kinds can be hosted in Arca, including images, books, newspapers, PDFs, 3D objects, videos and sound recordings. Arca is primarily an open access repository with materials made freely available online.
 
-Arca was initially developed with seed-funding from the Ministry of Advanced Education to provide BC post-secondary institutions with access to shared digital repository infrastructure. The [Arca Advisory Committee](https://bceln.ca/services/shared-services/arca/committees-groups), representative of Arca participants and responsible for oversight of Arca operations, has since extended Arca's mandate beyond the post-secondary sector in order to benefit other BC GLAM sector organisations. 
+Arca was initially developed with seed-funding from the Ministry of Post-Secondary Education and Labour to provide BC post-secondary institutions with access to shared digital repository infrastructure. The [Arca Advisory Committee](https://bceln.ca/services/shared-services/arca/committees-groups), representative of Arca participants and responsible for oversight of Arca operations, has since extended Arca's mandate beyond the post-secondary sector in order to benefit other BC GLAM sector organisations. 
 
 For more information about Arca, visit the [Arca pages](https://bceln.ca/services/shared-services/arca) on the BC ELN website.
 
